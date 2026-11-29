@@ -1,0 +1,4 @@
+subdomain: yana-aleks
+type: CNAME
+target: a9703307-lang.github.io
+comment: Ссылка на репозиторий my-first-page
