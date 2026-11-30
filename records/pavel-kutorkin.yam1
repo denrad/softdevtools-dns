@@ -1,0 +1,4 @@
+subdomain: pavel-kutorkin
+type: CNAME
+target: kutorkin-dev.github.io
+repository: https://github.com/kutorkin-dev/lab5
