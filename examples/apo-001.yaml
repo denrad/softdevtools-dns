@@ -1,0 +1,4 @@
+subdomain: apo-001
+type: CNAME
+target: apo-001.github.io
+repository: https://github.com/apo-001/my-first-page
